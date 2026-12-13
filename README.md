@@ -1,7 +1,17 @@
-# Rust Button
+<h1 align="left">
+  <img src="icon.ico" width="40" alt="" align="top">
+  Rust Button
+</h1>
 
 **A button. The color of rust. Written in Rust.**
 The naming committee met for four seconds and nobody objected.
+
+<p align="left">
+  <img src="https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Fuck%20it-Ship%20it-blue?style=for-the-badge" alt="Fuck it">
+   <img src="https://img.shields.io/badge/LICENSE-THE%20UNLICENSE-red?style=for-the-badge" alt="LICENSE">
+</p>
 
 ---
 
